@@ -1,0 +1,9 @@
+{
+  "H2O": ["water"],
+  "NaOH": ["sodium hydroxide"],
+  "HCl": ["hydrochloric acid"],
+  "Fe": ["iron"],
+  "Al": ["aluminum", "aluminium"],
+  "O2": ["oxygen"],
+  "H2": ["hydrogen"]
+}
